@@ -16,3 +16,11 @@ result_3 = re.findall(pattern, text_2)
 print(result_3)
 
 #Example 4 - Replace spaces with underscore 
+text_3 = "Machine Learning Course"
+result_4 = re.sub(r'\s+', '_', text_3)
+print(result_4)
+
+#Example 5 - Extract a 10 digit phone number
+text_4 = "Contact: 9876543210"
+result_5 = re.findall(r'\d{10}', text_4)
+print(result_5)
