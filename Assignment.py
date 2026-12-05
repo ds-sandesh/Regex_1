@@ -1,3 +1,5 @@
+#NLP Assignment 1
+
 import re
 text = "On 14-03-2025, Dr. Ayesha Rahman and Prof. Daniel Chen launched the CrackSeg-XAI  project at Dhaka University to label 4850 pavement images using explainable AI.   The team spent 12 weeks collecting 3200 RGB images and 650 thermal frames, and the annotation budget reached 27500 USD by 30-06-2025. Anyone interested in joining the labeling sprint can write to ayesha.rahman@du.ac.bd or daniel.chen@research-lab.org before 05-12-2026. During testing, the model was overfitting, the GPU kept overheating, and the interns were still debugging the masking pipeline.   Please call the help desk at 9876543210 if the dashboard fails. Follow #CrackDetection #XAI #DigitalTwin #DeepLearning for weekly updates!"
 
