@@ -26,6 +26,7 @@ During testing, the model was overfitting, the GPU kept overheating, and the int
  Please call the help desk at 9876543210if the dashboard fails. Follow #CrackDetection #XAI #DigitalTwin #DeepLearning for weekly updates!
 ```
 
+```text
 
 ##Code Implemented 
 
@@ -94,4 +95,4 @@ Tasks 4, 5 and 10 return the transformed paragraph (see the script output).
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE).
+Released under the MIT License.
